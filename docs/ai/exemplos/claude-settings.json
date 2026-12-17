@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "Edit(package.json)",
+      "Edit(angular.json)",
+      "Edit(tsconfig*.json)",
+      "Edit(docs/ai/**)",
+      "Edit(scripts/coverage-diff.mjs)"
+    ],
+    "deny": [
+      "Bash(npm publish:*)",
+      "Bash(git push --force:*)",
+      "Bash(git merge:*)",
+      "Bash(rm -rf:*)"
+    ]
+  }
+}
