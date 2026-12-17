@@ -6,15 +6,23 @@ Cole no Devin, na raiz do projeto. Use na **primeira vez**, antes da revisão.
 Use a skill engenharia-reversa-mfe.
 
 Escopo: o projeto inteiro do componente (código,
-serviços, configs de build e ambiente e testes).
-Descubra sozinho o que é componente e o que é shell.
-O shell é só para teste manual: não audite nem
-reporte problemas internos dele. Leia apenas o que
-ele fornece ao componente (inputs, eventos, token,
-CSS, fontes, providers, mocks, config), porque o
-consumidor real terá que fornecer o mesmo.
-Ignore node_modules, dist e coverage.
+serviços, configs de build e ambiente e testes) e
+o shell. Descubra qual é cada um.
 
+O shell simula o consumidor real e é onde testamos
+o componente manualmente. Então:
+- veja como ele importa, configura e usa o
+  componente (inputs, eventos, token, CSS, fontes,
+  providers, mocks, config)
+- execute o shell, se possível, e confirme entradas,
+  eventos e fluxos principais
+- aponte o que ele fornece ou simula e que o
+  consumidor real teria que fazer por conta própria
+- aponte cenários de consumo que ele não testa
+Não revise a qualidade interna do código do shell,
+só o que afeta o teste ou o consumo.
+
+Ignore node_modules, dist e coverage.
 Não leia a documentação existente agora; baseie-se
 no código.
 
@@ -27,7 +35,7 @@ dos riscos críticos e altos.
 
 Não altere código. Se não achar a skill ou tiver
 dúvida, me pergunte. No final, diga o que NÃO foi
-lido ou verificado.
+lido, executado ou verificado.
 ```
 
 ## Depois
